@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Argentina | Guía para estudiantes peruanos en universidades públicas</title>
+  <meta name="description" content="Orientación clara para estudiantes peruanos que desean estudiar carreras de grado en universidades públicas de Argentina como UBA, UNLP, UNC y UTN.">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio" aria-label="Campus Argentina, ir al inicio">
+        <svg class="brand-mark" width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <rect width="32" height="32" rx="8" fill="#0B1F3A"/>
+          <path d="M16 6L26 11L16 16L6 11L16 6Z" fill="#EBF4FB"/>
+          <path d="M9 13.5V20.5C9 22.4 12.1 24.5 16 24.5C19.9 24.5 23 22.4 23 20.5V13.5L16 17L9 13.5Z" fill="#7CC0F2"/>
+        </svg>
+        <span class="brand-name">Campus <span>Argentina</span></span>
+      </a>
+
+      <button
+        id="menu-toggle"
+        class="menu-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="nav-menu"
+        aria-label="Abrir menú de navegación"
+      >
+        <span class="menu-toggle-bar" aria-hidden="true"></span>
+        <span class="menu-toggle-bar" aria-hidden="true"></span>
+        <span class="menu-toggle-bar" aria-hidden="true"></span>
+      </button>
+
+      <nav id="nav-menu" class="site-nav" aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="#beneficios">Beneficios</a></li>
+          <li><a class="nav-link" href="#proceso">Proceso</a></li>
+          <li><a class="nav-link" href="#universidades">Universidades</a></li>
+          <li><a class="nav-link" href="#faq">Preguntas</a></li>
+          <li><a class="nav-link nav-cta" href="#consulta">Solicitar orientación</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido-principal">
+    <!-- Hero -->
+    <section id="inicio" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">De Perú a la universidad pública argentina</p>
+          <h1>Estudia en universidades públicas de Argentina con una ruta clara desde Perú</h1>
+          <p class="hero-lead">
+            Te orientamos paso a paso para postular a instituciones como la UBA, UNLP, UNC y UTN: desde el visado y apostilla de tus documentos en Perú hasta tu ingreso académico y adaptación en el país.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#consulta">Recibir orientación gratuita</a>
+            <a class="btn btn-secondary" href="#proceso">Ver paso a paso</a>
+          </div>
+          <p class="hero-note">
+            Información actualizada sobre documentación MINEDU, Apostilla de La Haya, convalidación y residencia Mercosur.
+          </p>
+        </div>
+
+        <aside class="hero-card" aria-label="Resumen de ventajas clave">
+          <h2 class="hero-card-title">Tu plan de estudio en datos clave</h2>
+          <ul class="hero-metrics">
+            <li class="metric-item">
+              <span class="metric-value">$0</span>
+              <span class="metric-label">Arancel en carreras de grado en universidades nacionales públicas</span>
+            </li>
+            <li class="metric-item">
+              <span class="metric-value">4 etapas</span>
+              <span class="metric-label">Ruta ordenada: papeles en Perú, convalidación, ingreso y radicación</span>
+            </li>
+            <li class="metric-item">
+              <span class="metric-value">Mercosur</span>
+              <span class="metric-label">Acceso a residencia temporaria y DNI argentino para ciudadanos peruanos</span>
+            </li>
+            <li class="metric-item">
+              <span class="metric-value">UBA · UNLP · UNC · UTN</span>
+              <span class="metric-label">Instituciones referentes en medicina, ingenierías, diseño y humanidades</span>
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Beneficios -->
+    <section id="beneficios" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Por qué elegir Argentina</p>
+          <h2>Beneficios reales para estudiantes peruanos</h2>
+          <p class="section-subtitle">
+            Cada año miles de jóvenes de Lima y regiones viajan a cursar su carrera universitaria en el sistema público argentino.
+          </p>
+        </div>
+
+        <div class="benefits-grid">
+          <article class="card">
+            <div class="card-badge" aria-hidden="true">01</div>
+            <h3>Gratuidad en carreras de grado</h3>
+            <p>
+              Las universidades nacionales públicas no cobran mensualidades ni matrícula de grado a estudiantes extranjeros, lo que te permite enfocar tu presupuesto en vivienda y manutención.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-badge" aria-hidden="true">02</div>
+            <h3>Prestigio académico internacional</h3>
+            <p>
+              Instituciones como la UBA, UNLP, UNC y UTN cuentan con reconocimiento en toda Latinoamérica y títulos validables de regreso en Perú ante SUNEDU.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-badge" aria-hidden="true">03</div>
+            <h3>Trámite de residencia Mercosur</h3>
+            <p>
+              Por ser Perú Estado Asociado al Mercosur, puedes tramitar tu residencia temporaria y DNI argentino presentando tu documentación apostillada sin necesidad de visa previa compleja.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-badge" aria-hidden="true">04</div>
+            <h3>Comunidad peruana y cercanía cultural</h3>
+            <p>
+              Compartimos idioma y tradiciones académicas, además de una amplia red de estudiantes peruanos en Buenos Aires, La Plata y Córdoba que facilita tu integración.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Paso a paso -->
+    <section id="proceso" class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Hoja de ruta</p>
+          <h2>El proceso en 4 pasos claros</h2>
+          <p class="section-subtitle">
+            Planificar con tiempo evita demoras en las fechas de inscripción. Así se organiza el camino desde que estás en Perú hasta tus primeras clases.
+          </p>
+        </div>
+
+        <ol class="steps-grid">
+          <li class="step-card">
+            <span class="step-number">Paso 1</span>
+            <h3>Documentación en Perú</h3>
+            <p>
+              Solicita tu certificado oficial de estudios secundarios visado por la UGEL/MINEDU, aplica la Apostilla de La Haya en Relaciones Exteriores y tramita tus antecedentes penales apostillados.
+            </p>
+          </li>
+
+          <li class="step-card">
+            <span class="step-number">Paso 2</span>
+            <h3>Convalidación y preinscripción</h3>
+            <p>
+              Realiza la convalidación del título secundario ante el Ministerio de Educación de Argentina y completa la preinscripción en línea dentro del calendario oficial de la universidad elegida.
+            </p>
+          </li>
+
+          <li class="step-card">
+            <span class="step-number">Paso 3</span>
+            <h3>Ingreso universitario</h3>
+            <p>
+              Cursa el ciclo inicial según la institución: CBC o UBA XXI en la UBA, o el curso de nivelación e ingreso propio de cada facultad en UNLP, UNC o UTN.
+            </p>
+          </li>
+
+          <li class="step-card">
+            <span class="step-number">Paso 4</span>
+            <h3>Radicación y adaptación</h3>
+            <p>
+              Gestiona tu residencia Mercosur y DNI en Migraciones, asegura tu alojamiento cercano a la sede, activa tu tarjeta SUBE de transporte y organízate para la vida universitaria.
+            </p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Universidades destacadas -->
+    <section id="universidades" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Opciones académicas</p>
+          <h2>Universidades públicas destacadas</h2>
+          <p class="section-subtitle">
+            Explora las principales casas de estudio elegidas por estudiantes peruanos y filtra por ciudad o alcance.
+          </p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filtrar universidades por ubicación">
+          <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">Todas</button>
+          <button class="filter-btn" type="button" data-filter="caba" aria-pressed="false">Buenos Aires (CABA)</button>
+          <button class="filter-btn" type="button" data-filter="la-plata" aria-pressed="false">La Plata</button>
+          <button class="filter-btn" type="button" data-filter="cordoba" aria-pressed="false">Córdoba</button>
+          <button class="filter-btn" type="button" data-filter="nacional" aria-pressed="false">Red nacional</button>
+        </div>
+
+        <div class="uni-grid">
+          <article class="uni-card" data-region="caba">
+            <div class="uni-card-top">
+              <span class="uni-tag">Buenos Aires (CABA)</span>
+              <h3>UBA — Universidad de Buenos Aires</h3>
+              <p class="uni-desc">
+                La universidad más grande del país y referente regional. Ofrece ingreso abierto sin examen eliminatorio previo mediante el Ciclo Básico Común.
+              </p>
+            </div>
+            <dl class="uni-meta">
+              <div>
+                <dt>Carreras destacadas</dt>
+                <dd>Medicina, Arquitectura, Derecho, Ingeniería, Ciencias Económicas</dd>
+              </div>
+              <div>
+                <dt>Modalidad de ingreso</dt>
+                <dd>CBC presencial o materias a distancia por UBA XXI</dd>
+              </div>
+            </dl>
+            <button class="btn btn-outline js-select-uni" type="button" data-uni="UBA">
+              Consultar sobre UBA
+            </button>
+          </article>
+
+          <article class="uni-card" data-region="la-plata">
+            <div class="uni-card-top">
+              <span class="uni-tag">La Plata, Prov. de Buenos Aires</span>
+              <h3>UNLP — Universidad Nacional de La Plata</h3>
+              <p class="uni-desc">
+                Ciudad universitaria por excelencia a una hora de Buenos Aires, con fuerte tradición científica, vida estudiantil caminable y costo de vida más accesible.
+              </p>
+            </div>
+            <dl class="uni-meta">
+              <div>
+                <dt>Carreras destacadas</dt>
+                <dd>Medicina, Informática, Periodismo, Diseño, Ingeniería</dd>
+              </div>
+              <div>
+                <dt>Modalidad de ingreso</dt>
+                <dd>Curso de ingreso y nivelación propio de cada facultad</dd>
+              </div>
+            </dl>
+            <button class="btn btn-outline js-select-uni" type="button" data-uni="UNLP">
+              Consultar sobre UNLP
+            </button>
+          </article>
+
+          <article class="uni-card" data-region="cordoba">
+            <div class="uni-card-top">
+              <span class="uni-tag">Córdoba Capital</span>
+              <h3>UNC — Universidad Nacional de Córdoba</h3>
+              <p class="uni-desc">
+                La universidad más antigua de Argentina, con una enorme Ciudad Universitaria, amplia oferta de becas de comedor y gran comunidad latinoamericana.
+              </p>
+            </div>
+            <dl class="uni-meta">
+              <div>
+                <dt>Carreras destacadas</dt>
+                <dd>Medicina, Ingeniería, Odontología, Arquitectura, Comunicación</dd>
+              </div>
+              <div>
+                <dt>Modalidad de ingreso</dt>
+                <dd>Ciclo de Nivelación específico por facultad</dd>
+              </div>
+            </dl>
+            <button class="btn btn-outline js-select-uni" type="button" data-uni="UNC">
+              Consultar sobre UNC
+            </button>
+          </article>
+
+          <article class="uni-card" data-region="nacional">
+            <div class="uni-card-top">
+              <span class="uni-tag">Sedes en todo el país</span>
+              <h3>UTN — Universidad Tecnológica Nacional</h3>
+              <p class="uni-desc">
+                Especializada en ingenierías con fuerte orientación práctica y horarios compatibles para estudiantes que trabajan en paralelo a la carrera.
+              </p>
+            </div>
+            <dl class="uni-meta">
+              <div>
+                <dt>Carreras destacadas</dt>
+                <dd>Ingeniería en Sistemas, Industrial, Mecánica, Electrónica, Civil</dd>
+              </div>
+              <div>
+                <dt>Modalidad de ingreso</dt>
+                <dd>Seminario Universitario de nivelación y evaluación diagnóstica</dd>
+              </div>
+            </dl>
+            <button class="btn btn-outline js-select-uni" type="button" data-uni="UTN">
+              Consultar sobre UTN
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Preguntas frecuentes -->
+    <section id="faq" class="section">
+      <div class="container faq-container">
+        <div class="section-header">
+          <p class="eyebrow">Dudas habituales</p>
+          <h2>Preguntas frecuentes</h2>
+          <p class="section-subtitle">
+            Respuestas concretas sobre costos, trámites en Perú, plazos de convalidación y vida en Argentina.
+          </p>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <h3>
+              <button
+                class="faq-trigger"
+                type="button"
+                id="faq-btn-1"
+                aria-expanded="false"
+                aria-controls="faq-panel-1"
+              >
+                <span>¿Realmente es gratis estudiar una carrera de grado para estudiantes peruanos?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-1" role="region" aria-labelledby="faq-btn-1" hidden>
+              <p>
+                Sí. Las universidades nacionales públicas de Argentina no cobran cuotas mensuales ni derecho de enseñanza en carreras de grado a ciudadanos argentinos ni extranjeros con residencia regularizada. Solo debes cubrir gastos administrativos menores (certificados, materiales de estudio o fotocopias) y tu costo de vida.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button
+                class="faq-trigger"
+                type="button"
+                id="faq-btn-2"
+                aria-expanded="false"
+                aria-controls="faq-panel-2"
+              >
+                <span>¿Necesito sacar visa de estudiante antes de viajar desde Perú?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-2" role="region" aria-labelledby="faq-btn-2" hidden>
+              <p>
+                Por el Acuerdo de Residencia del Mercosur, los ciudadanos peruanos pueden ingresar a Argentina como turistas (con pasaporte o DNI peruano vigente) e iniciar en destino el trámite de residencia temporaria por nacionalidad ante la Dirección Nacional de Migraciones, siempre que traigas tus antecedentes penales y partida de nacimiento debidamente apostillados.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button
+                class="faq-trigger"
+                type="button"
+                id="faq-btn-3"
+                aria-expanded="false"
+                aria-controls="faq-panel-3"
+              >
+                <span>¿Cuánto demoran la apostilla y la convalidación del título secundario?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-3" role="region" aria-labelledby="faq-btn-3" hidden>
+              <p>
+                En Perú, el visado en UGEL/MINEDU y la Apostilla de La Haya pueden tomar entre 2 y 5 semanas según la ciudad y disponibilidad de citas. Luego, el trámite de convalidación del secundario en Argentina suele tardar algunas semanas adicionales; por eso recomendamos comenzar al menos 4 a 6 meses antes del cierre de inscripciones.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button
+                class="faq-trigger"
+                type="button"
+                id="faq-btn-4"
+                aria-expanded="false"
+                aria-controls="faq-panel-4"
+              >
+                <span>¿Puedo cursar materias a distancia desde Perú antes de viajar?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-4" role="region" aria-labelledby="faq-btn-4" hidden>
+              <p>
+                En la UBA puedes cursar materias del CBC en modalidad virtual a través de UBA XXI, aunque los exámenes finales presenciales requieren viajar o seguir las disposiciones vigentes de cada cuatrimestre. En otras universidades, el curso de ingreso suele requerir asistencia presencial o evaluación en sede.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button
+                class="faq-trigger"
+                type="button"
+                id="faq-btn-5"
+                aria-expanded="false"
+                aria-controls="faq-panel-5"
+              >
+                <span>¿Cuál es el presupuesto mensual estimado para vivir en Argentina?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-5" role="region" aria-labelledby="faq-btn-5" hidden>
+              <p>
+                El presupuesto varía según la ciudad y el tipo de alojamiento (residencia estudiantil, habitación compartida o departamento). En general, Buenos Aires (CABA) tiene costos de alquiler más altos que La Plata o Córdoba. Al solicitar orientación te compartimos una referencia actualizada de vivienda, alimentación y transporte.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button
+                class="faq-trigger"
+                type="button"
+                id="faq-btn-6"
+                aria-expanded="false"
+                aria-controls="faq-panel-6"
+              >
+                <span>¿Puedo trabajar legalmente mientras estudio en una universidad pública?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-6" role="region" aria-labelledby="faq-btn-6" hidden>
+              <p>
+                Sí. Una vez que obtienes tu precaria de residencia y posteriormente tu DNI argentino mediante el trámite Mercosur, quedas habilitado para trabajar en relación de dependencia o de forma independiente mientras cursas tus estudios.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Formulario de consulta -->
+    <section id="consulta" class="section section-alt">
+      <div class="container consult-grid">
+        <div class="consult-info">
+          <p class="eyebrow">Asesoría personalizada</p>
+          <h2>Solicita orientación para tu postulación</h2>
+          <p class="consult-lead">
+            Cuéntanos en qué etapa estás y qué universidad te interesa. Te responderemos con la lista exacta de requisitos, fechas clave y próximos pasos para viajar sin contratiempos.
+          </p>
+          <ul class="consult-checklist">
+            <li>Revisión de documentos necesarios según tu ciudad en Perú.</li>
+            <li>Calendario de preinscripción de UBA, UNLP, UNC o UTN.</li>
+            <li>Guía práctica de radicación Mercosur y primer mes en Argentina.</li>
+          </ul>
+        </div>
+
+        <div class="consult-card">
+          <form id="consulta-form" class="consulta-form" novalidate>
+            <div class="form-group">
+              <label for="nombre">Nombre y apellido <span class="req" aria-hidden="true">*</span></label>
+              <input
+                type="text"
+                id="nombre"
+                name="nombre"
+                autocomplete="name"
+                placeholder="Ej. Lucía Paredes Quispe"
+                required
+              >
+              <p class="field-error" id="error-nombre" aria-live="polite"></p>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="email">Correo electrónico <span class="req" aria-hidden="true">*</span></label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  autocomplete="email"
+                  placeholder="lucia@ejemplo.com"
+                  required
+                >
+                <p class="field-error" id="error-email" aria-live="polite"></p>
+              </div>
+
+              <div class="form-group">
+                <label for="telefono">WhatsApp (opcional)</label>
+                <input
+                  type="tel"
+                  id="telefono"
+                  name="telefono"
+                  autocomplete="tel"
+                  placeholder="+51 999 888 777"
+                >
+                <p class="field-error" id="error-telefono" aria-live="polite"></p>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="universidad">Universidad de interés <span class="req" aria-hidden="true">*</span></label>
+                <select id="universidad" name="universidad" required>
+                  <option value="">Selecciona una opción</option>
+                  <option value="UBA">UBA (Universidad de Buenos Aires)</option>
+                  <option value="UNLP">UNLP (Universidad Nacional de La Plata)</option>
+                  <option value="UNC">UNC (Universidad Nacional de Córdoba)</option>
+                  <option value="UTN">UTN (Universidad Tecnológica Nacional)</option>
+                  <option value="Aún no decido">Aún no decido</option>
+                </select>
+                <p class="field-error" id="error-universidad" aria-live="polite"></p>
+              </div>
+
+              <div class="form-group">
+                <label for="etapa">Etapa actual <span class="req" aria-hidden="true">*</span></label>
+                <select id="etapa" name="etapa" required>
+                  <option value="">Selecciona tu etapa</option>
+                  <option value="Terminando el colegio en Perú">Terminando el colegio en Perú</option>
+                  <option value="Ya egresé y preparo documentos">Ya egresé y preparo documentos</option>
+                  <option value="Tengo documentos apostillados">Tengo documentos apostillados</option>
+                  <option value="Ya estoy en Argentina">Ya estoy en Argentina</option>
+                </select>
+                <p class="field-error" id="error-etapa" aria-live="polite"></p>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="mensaje">Tu consulta o carrera de interés <span class="req" aria-hidden="true">*</span></label>
+              <textarea
+                id="mensaje"
+                name="mensaje"
+                rows="4"
+                placeholder="Cuéntanos qué carrera quieres estudiar, en qué mes planeas viajar y qué dudas tienes sobre los trámites..."
+                required
+              ></textarea>
+              <p class="field-error" id="error-mensaje" aria-live="polite"></p>
+            </div>
+
+            <div class="form-group form-check">
+              <div class="check-row">
+                <input type="checkbox" id="acepto" name="acepto" required>
+                <label for="acepto">
+                  Confirmo que mis datos son correctos y acepto recibir orientación informativa sobre el ingreso universitario en Argentina.
+                </label>
+              </div>
+              <p class="field-error" id="error-acepto" aria-live="polite"></p>
+            </div>
+
+            <button class="btn btn-primary btn-block" type="submit">Enviar consulta</button>
+          </form>
+
+          <div
+            id="form-confirmation"
+            class="form-confirmation"
+            role="status"
+            aria-live="polite"
+            tabindex="-1"
+            hidden
+          >
+            <div class="confirm-badge" aria-hidden="true">✓</div>
+            <h3>¡Consulta registrada con éxito!</h3>
+            <p>
+              Gracias, <strong id="confirm-nombre"></strong>. Registramos tu interés en
+              <strong id="confirm-universidad"></strong> y enviaremos la guía de pasos al correo
+              <strong id="confirm-email"></strong>.
+            </p>
+            <p class="confirm-sub">
+              Mientras tanto, asegúrate de tener tu DNI o pasaporte vigente y consulta en tu UGEL el estado de tu certificado de estudios secundarios.
+            </p>
+            <button id="nueva-consulta" class="btn btn-secondary" type="button">
+              Enviar otra consulta
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <p class="footer-title">Campus Argentina</p>
+        <p class="footer-text">
+          Portal informativo para estudiantes peruanos interesados en universidades públicas nacionales de Argentina.
+        </p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Enlaces del pie de página">
+        <a href="#beneficios">Beneficios</a>
+        <a href="#proceso">Paso a paso</a>
+        <a href="#universidades">Universidades</a>
+        <a href="#faq">Preguntas frecuentes</a>
+        <a href="#consulta">Consulta</a>
+      </nav>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>
+        Campus Argentina es una guía de orientación informativa independiente; verifica siempre fechas y requisitos finales en los sitios oficiales de cada universidad y organismos migratorios.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
